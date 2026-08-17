@@ -33,16 +33,26 @@ No dependencies — build and test use the Node 20 standard library only.
 | Netlify | build command | `npm run build` |
 | Netlify | publish dir | `dist` |
 
+## Live URLs
+
+| What | Where |
+|---|---|
+| Production site | https://devops-webapp-kinshuk-vle3.netlify.app |
+| Repository | https://github.com/KinshukAgarwal/devops-webapp |
+| Pipeline runs | https://github.com/KinshukAgarwal/devops-webapp/actions |
+| Netlify deploys | https://app.netlify.com/projects/devops-webapp-kinshuk-vle3/deploys |
+| Slack channel | `#ci-cd-alerts` in the `Devops` workspace |
+
 ## Evidence for submission
 
-| Rubric item | Artifact | Status |
+| Rubric item | Artifact | Where to capture |
 |---|---|---|
-| CI/CD pipeline runs on commit | Screenshot: Actions run, all steps green | _paste link/screenshot_ |
-| Build logs & timestamps | Screenshot: expanded "Build project" + "Run tests" logs | _paste_ |
-| ChatOps notification | Screenshot: `#ci-cd-alerts` message | _paste_ |
-| Failure notification | Screenshot: red build → `:x: Build failure` in Slack | _paste_ |
-| Deployment on Netlify | Live production URL | _paste_ |
-| Netlify auto-update on commit | Screenshot: Netlify deploy log after a push | _paste_ |
+| CI/CD pipeline runs on commit | Run `32053622384` — all steps green | Actions tab → "Update heading to verify end-to-end automation" |
+| Build logs & timestamps | Same run, expand "Build project" and "Run tests" | `built dist/ (build id: a77faa6)`, `# pass 1 # fail 0` |
+| ChatOps success notification | `✅ Build success` in `#ci-cd-alerts` | Slack channel |
+| ChatOps failure notification | Run `32053668696` → `❌ Build failure` | Slack channel, red entry |
+| Deployment on Netlify | `main@f599b40` marked **Published** | Netlify → Deploys |
+| Netlify auto-update on commit | One production deploy per commit, four in a row | Netlify → Deploys list |
 
 ### Reflection (viva prep)
 

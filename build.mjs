@@ -1,6 +1,7 @@
 import { cp, readFile, writeFile, rm } from "node:fs/promises";
 
-const buildId = process.env.GITHUB_SHA?.slice(0, 7) ?? "local";
+// GITHUB_SHA in Actions, COMMIT_REF on Netlify
+const buildId = (process.env.GITHUB_SHA ?? process.env.COMMIT_REF)?.slice(0, 7) ?? "local";
 
 await rm("dist", { recursive: true, force: true });
 await cp("src", "dist", { recursive: true });
